@@ -3,7 +3,7 @@ import google.generativeai as genai
 import os
 
 # 1. Put your API Key here directly for this test
-api_key = "AIzaSyDkS0js8GRcJAMyJldW6uSjYMb9e1FwK6Q" 
+api_key = "// YOUR API KEY " 
 
 genai.configure(api_key=api_key)
 
